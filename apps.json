@@ -1,0 +1,27 @@
+{
+  "name": "Podish AltStore Repo",
+  "identifier": "com.meokit.podish-altstore",
+  "apps": [
+    {
+      "name": "Podish",
+      "bundleIdentifier": "com.meokit.podish",
+      "developerName": "meokit",
+      "localizedDescription": "x86 emulator for iOS",
+      "iconURL": "https://raw.githubusercontent.com/meokit/podish-altstore/main/icon.png",
+      "versions": [
+        {
+          "version": "0.2.0",
+          "date": "2026-04-26",
+          "localizedDescription": "Release 0.2.0",
+          "downloadURL": "https://github.com/meokit/podish-altstore/releases/download/v0.2.0/Podish.ipa",
+          "size": 7600355
+        }
+      ],
+      "version": "0.2.0",
+      "versionDate": "2026-04-26",
+      "versionDescription": "Release 0.2.0",
+      "downloadURL": "https://github.com/meokit/podish-altstore/releases/download/v0.2.0/Podish.ipa",
+      "size": 7600355
+    }
+  ]
+}
